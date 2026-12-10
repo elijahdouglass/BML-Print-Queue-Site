@@ -4,16 +4,14 @@ This guide walks you through running the BML Print Queue website **on your own c
 
 > **Your local copy is a safe sandbox.** Nothing you do here affects the live website or real student data, with one exception: uploading your changes to GitHub's `main` branch (see [Part 7](#part-7-saving-and-sharing-your-changes)).
 
-**Time needed:** about 45–60 minutes the first time, and about 2 minutes every time after that.
-
 ---
 
 ## Contents
 
-- [Part 1: Install the tools (one time only)](#part-1-install-the-tools-one-time-only)
-- [Part 2: Download the website code (one time only)](#part-2-download-the-website-code-one-time-only)
-- [Part 3: Set up the database and settings (one time only)](#part-3-set-up-the-database-and-settings-one-time-only)
-- [Part 4: Start the website (every time)](#part-4-start-the-website-every-time)
+- [Part 1: Install the tools](#part-1-install-the-tools-one-time-only)
+- [Part 2: Download the website code](#part-2-download-the-website-code-one-time-only)
+- [Part 3: Set up the database and settings](#part-3-set-up-the-database-and-settings-one-time-only)
+- [Part 4: Start the website](#part-4-start-the-website-every-time)
 - [Part 5: Test the website](#part-5-test-the-website)
 - [Part 6: Making changes](#part-6-making-changes)
 - [Part 7: Saving and sharing your changes](#part-7-saving-and-sharing-your-changes)
@@ -23,7 +21,7 @@ This guide walks you through running the BML Print Queue website **on your own c
 
 ---
 
-## Part 1: Install the tools (one time only)
+## Part 1: Install the tools
 
 You need five free programs. Install them **in this order**, accepting the default options in each installer unless this guide says otherwise.
 
@@ -77,7 +75,7 @@ Each should print a version number, such as `v20.11.0`. If one says **"not recog
 
 ---
 
-## Part 2: Download the website code (one time only)
+## Part 2: Download the website code
 
 1. Open **VS Code**.
 2. Press **Ctrl+Shift+P** (Mac: **Cmd+Shift+P**), type `Git: Clone`, and press **Enter**.
@@ -113,7 +111,7 @@ You'll see a lot of text scroll by. Yellow **"WARN"** messages are normal. Only 
 
 ---
 
-## Part 3: Set up the database and settings (one time only)
+## Part 3: Set up the database and settings
 
 ### Step 3.1: Start a database
 
@@ -180,7 +178,7 @@ You should see **"All migrations have been successfully applied"** (or "No pendi
 
 ---
 
-## Part 4: Start the website (every time)
+## Part 4: Start the website
 
 The website has two halves that each need their own terminal:
 
@@ -314,7 +312,7 @@ Open `src/backend/services/email.service.ts` and search for the text you want to
 
 ## Part 7: Saving and sharing your changes
 
-> ⚠️ **Important:** this project is set up so that **anything uploaded ("pushed") to the `main` branch on GitHub goes live on the real website within a few minutes.** Always test your changes locally first (Part 5), and when in doubt, use a separate branch and ask a project maintainer to review it.
+>**Important:** this project is set up so that **anything uploaded ("pushed") to the `main` branch on GitHub goes live on the real website within a few minutes.** Always test your changes locally first (Part 5), and when in doubt, use a separate branch and ask a project maintainer to review it.
 
 ### The safe way: a separate branch (recommended)
 
